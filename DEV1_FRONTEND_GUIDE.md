@@ -14,10 +14,11 @@
 ## 📋 Phase 1: Foundation & Layout (Week 1-2)
 **Mục tiêu:** Tạo nền tảng UI và layout cơ bản
 
-### 1.1 Setup Dependencies
+### 1.1 Workspace Dependencies
 ```bash
-cd lumi-frontend
-npm install zustand @tanstack/react-query react-hook-form zod @headlessui/react @heroicons/react next-intl axios date-fns clsx tailwind-merge
+# Run from the repository root after the workspace foundation is merged
+npm install
+npm run dev:storefront
 ```
 
 ### 1.2 Layout Components

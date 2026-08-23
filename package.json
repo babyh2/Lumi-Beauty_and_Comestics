@@ -1,0 +1,20 @@
+{
+  "name": "lumi-beauty",
+  "version": "0.1.0",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev:storefront": "npm run dev -w @lumi/storefront",
+    "dev:admin": "npm run dev -w @lumi/admin",
+    "build:storefront": "npm run build -w @lumi/storefront",
+    "build:admin": "npm run build -w @lumi/admin",
+    "start:storefront": "npm run start -w @lumi/storefront",
+    "start:admin": "npm run start -w @lumi/admin",
+    "lint": "npm run lint --workspaces --if-present",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "build": "npm run build --workspaces --if-present"
+  }
+}
