@@ -1,8 +1,12 @@
 import ForgotPasswordForm from "@/components/auth/ForgotPasswordForm";
+import PageBack from "@/components/layout/PageBack";
 
 export default function ForgotPasswordPage() {
   return (
     <div>
+      <div className="mb-3">
+        <PageBack href="/auth/login" label="Back to sign in" variant="icon" />
+      </div>
       <h1 className="mb-2.5 text-[30px] font-extrabold tracking-[-0.02em] text-[#1A1013]">
         Forgot your password?
       </h1>
