@@ -1,13 +1,13 @@
 <<<<<<< HEAD
+<<<<<<< HEAD
+=======
+import { AuthLayout } from "@lumi/shared";
+
+>>>>>>> ccc2da128e0cda4fafd2b06611ef92f1bfcb5ade
 export default function StorefrontAuthLayout({ children }: { children: React.ReactNode }) {
-  return (
-    <div className="flex min-h-[calc(100vh-72px)] items-center justify-center bg-[#F9F5F6] py-12 px-4 sm:px-6 lg:px-8">
-      <div className="w-full max-w-md space-y-8 rounded-2xl bg-white p-10 shadow-lg">
-        {children}
-      </div>
-    </div>
-  );
+  return <AuthLayout>{children}</AuthLayout>;
 }
+<<<<<<< HEAD
 =======
 "use client";
 
@@ -75,3 +75,5 @@ export default function CheckoutLayout({ children }: { children: React.ReactNode
   );
 }
 >>>>>>> e1e338425016245bfa5ebbd14c2573bd8def9e45
+=======
+>>>>>>> ccc2da128e0cda4fafd2b06611ef92f1bfcb5ade
