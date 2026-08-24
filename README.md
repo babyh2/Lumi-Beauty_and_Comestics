@@ -40,8 +40,8 @@ Dự án có 4 tài liệu chính để hướng dẫn development:
 ## 🚀 Quick Start
 
 ### Prerequisites
-- Node.js 18+ 
-- npm hoặc yarn
+- Node.js 18+
+- npm
 - Git
 - GitHub account với access to repo
 
@@ -52,41 +52,43 @@ Dự án có 4 tài liệu chính để hướng dẫn development:
 git clone https://github.com/your-username/Lumi-Beauty_and_Comestics.git
 cd Lumi-Beauty_and_Comestics
 
-# 2. Install frontend dependencies
-cd lumi-frontend
+# 2. Install all workspace dependencies
 npm install
 
-# 3. Setup environment variables
-cp .env.example .env.local
-# Edit .env.local với configuration của bạn
+# 3. Setup local environment files
+cp apps/storefront/.env.example apps/storefront/.env.local
+cp apps/admin/.env.example apps/admin/.env.local
 
-# 4. Run development server
-npm run dev
-
-# 5. Open browser
+# 4. Start the storefront
+npm run dev:storefront
 # http://localhost:3000
+
+# 5. Start the admin app in a separate terminal
+npm run dev:admin
+# http://localhost:3010
 ```
 
 ### Project Structure
 
 ```
 Lumi-Beauty_and_Comestics/
-├── lumi-frontend/          # Next.js 14 frontend application
-│   ├── src/
-│   │   ├── app/           # App Router pages
-│   │   ├── components/    # React components
-│   │   ├── services/      # API services
-│   │   ├── hooks/         # Custom hooks
-│   │   ├── store/         # Zustand stores
-│   │   └── types/         # TypeScript types
-│   ├── public/            # Static assets
-│   └── package.json
-│
-├── SYSTEM_DESIGN.md       # System architecture
-├── FRONTEND_STRUCTURE.md  # Frontend structure
-├── TEAM_WORK_BREAKDOWN.md # Task breakdown
-├── GITHUB_PROJECT_GUIDE.md # GitHub workflow
-└── README.md              # This file
+├── apps/
+│   ├── storefront/            # Customer-facing Next.js 14 application
+│   │   ├── src/
+│   │   │   ├── app/           # App Router pages
+│   │   │   ├── hooks/         # Custom hooks
+│   │   │   ├── lib/           # API client and utilities
+│   │   │   ├── store/         # Zustand stores
+│   │   │   └── types/         # TypeScript types
+│   │   └── public/            # Static assets
+│   └── admin/                 # Admin Next.js 14 application (Phase 4 shell)
+├── packages/
+│   └── shared/                # Cross-app code with explicit shared ownership
+├── SYSTEM_DESIGN.md           # System architecture
+├── FRONTEND_STRUCTURE.md      # Frontend structure
+├── TEAM_WORK_BREAKDOWN.md     # Task breakdown
+├── GITHUB_PROJECT_GUIDE.md    # GitHub workflow
+└── README.md                  # This file
 ```
 
 ---

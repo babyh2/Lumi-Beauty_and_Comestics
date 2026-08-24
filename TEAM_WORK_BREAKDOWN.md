@@ -1,5 +1,19 @@
 # Phân Chia Công Việc - Team 3 Frontend Developers
 
+## Foundation Prerequisite
+
+Trước khi bắt đầu Phase 1, tất cả developers dùng workspace root đã được setup sẵn:
+
+```bash
+npm install
+npm run dev:storefront
+npm run dev:admin
+```
+
+Khi copy code từ project hoàn thiện, mỗi PR chỉ được copy task của phase được giao và dependency trực tiếp của task đó. Không copy hoặc ghi đè `package.json`, `package-lock.json`, `apps/*/next.config.mjs`, Tailwind/PostCSS config, `.env.example`, `middleware.ts`, hay `packages/shared/src/index.ts` nếu chưa có Dev1 review.
+
+---
+
 ## Team Structure
 
 - **Dev1** (bạn): Senior Frontend Developer + Lead + Merger

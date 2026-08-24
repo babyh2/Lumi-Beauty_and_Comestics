@@ -1,7 +1,22 @@
 # Cấu trúc Thư mục Frontend - Lumi Beauty & Cosmetics
 
-## Tổng quan
-Cấu trúc frontend được tổ chức theo Next.js 14 App Router với TypeScript và TailwindCSS.
+## Workspace Structure
+
+```text
+apps/
+├── storefront/  # Customer-facing Next.js application
+├── admin/       # Admin application; feature work begins in Phase 4
+packages/
+└── shared/      # Explicitly shared cross-app modules only
+```
+
+- Use root `package.json` scripts to install, build, lint, and start workspace apps.
+- `@/*` remains app-local. Cross-app modules must be exported intentionally from `@lumi/shared`.
+- Do not add storefront-specific services, stores, pages, or product data to `packages/shared`.
+
+## Storefront Structure
+
+Cấu trúc frontend storefront được tổ chức theo Next.js 14 App Router với TypeScript và TailwindCSS.
 
 ## Cấu trúc Chi tiết
 
