@@ -13,8 +13,8 @@ export default function Header() {
   const pathname = usePathname();
   const [query, setQuery] = useState("");
   const hydrated = useHydrated();
-  const isAuthenticated = useAuthStore((s) => s.isAuthenticated);
-  const isLoggedIn = hydrated ? isAuthenticated : false;
+  const isStoreLoggedIn = useAuthStore((s) => s.isLoggedIn);
+  const isLoggedIn = hydrated ? isStoreLoggedIn : false;
 
   const submitSearch = () => {
     router.push(query.trim() ? `/search?q=${encodeURIComponent(query.trim())}` : "/search");
