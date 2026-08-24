@@ -23,9 +23,8 @@ export default function Header() {
   return (
     <header className="sticky top-0 z-40 border-b border-[#F3CFD6] bg-[#FADEE3]">
       <div className="mx-auto flex h-[72px] max-w-[1440px] items-center gap-9 px-10">
-        <Link href="/" className="flex flex-none items-center gap-[7px]">
-          <span className="text-2xl font-extrabold leading-none tracking-[-0.02em] text-[#1A1013]">Lumi</span>
-          <span className="mt-1 block h-[7px] w-[7px] rounded-full bg-[#E0356F]" />
+        <Link href="/" className="flex flex-none items-center py-1">
+          <img src="/logo.png" alt="Lumi" className="h-11 sm:h-12 w-auto object-contain" />
         </Link>
 
         <Suspense fallback={null}>
