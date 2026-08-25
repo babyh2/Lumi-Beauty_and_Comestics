@@ -8,7 +8,7 @@ import MiniCart from "./MiniCart";
 
 export default function CartButton() {
   const hydrated = useHydrated();
-  const cartCount = useCartStore((s) => s.getItemCount());
+  const cartCount = useCartStore((s) => s.items.length);
   const [open, setOpen] = useState(false);
   const closeTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
 
@@ -41,5 +41,3 @@ export default function CartButton() {
     </div>
   );
 }
-
-export { CartButton };
